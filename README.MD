@@ -6,7 +6,8 @@
 #
 ## <b>DDOS Attack Script :</b>
 <h3> <b>👽👾<i>Hulk</i></b> - most powerful ddos script based on python <br>
-<strong> ✒️ Author :  Sumalya Chatterjee </strong></h3>
+<strong> ✒️ Author :  Sumalya Chatterjee </strong></h3> 
+<strong> ✒️ Updated by :  Roushan </strong></h3> 
 
 #
 ## <b>Git Installation :</b>
